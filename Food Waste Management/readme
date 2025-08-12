@@ -1,0 +1,89 @@
+# 🍲 Local Food Wastage Management System
+
+## 📌 Overview
+The **Local Food Wastage Management System** is a data-driven web application designed to track, analyze, and optimize surplus food donations while minimizing wastage.  
+It helps **NGOs, food banks, community kitchens, and volunteers** make informed, real-time decisions by providing insights into donation patterns, demand trends, expiry alerts, and claim statistics.
+
+The system integrates:
+- **SQLite database** for structured data management.
+- **SQL analytics** for extracting actionable insights.
+- **Streamlit** frontend for an interactive dashboard.
+- **Plotly** for dynamic and interactive visualizations.
+
+By focusing on clear "Top N" metrics (e.g., Top 10 providers, cities, receivers), it ensures that data is concise, visually appealing, and decision-oriented.
+
+---
+
+## 🚀 Features
+- Interactive dashboard with real-time charts & tables.
+- “Top N” analytics to highlight key contributors & high-demand areas.
+- Expiry alerts for perishable food to minimize wastage.
+- Claims tracking: see completed vs. pending claims.
+- City-wise provider contact lookup.
+- Multiple chart types: Bar, Pie, Line.
+- Animated footer branding.
+- Project conclusion summary page.
+
+---
+
+## 🛠 Tech Stack
+**Frontend / Visualization**
+- Streamlit
+- Plotly
+
+**Backend & Database**
+- SQLite3
+- SQL for analytics
+
+**Data Processing**
+- Python (Pandas, SQLite3)
+
+---
+
+---
+
+## ⚙️ Installation & Setup
+1. **Clone the Repository**
+git clone https://github.com//local-food-wastage-management.git
+cd local-food-wastage-management
+
+2. **Run the Application**
+streamlit run app.py
+
+
+3. **Access the App**
+Open your browser at: [http://localhost:8501](http://localhost:8501)
+
+---
+
+## 📊 SQL Queries Implemented
+The dashboard includes 15 core analytics:
+1. Providers per City  
+2. Receivers per City  
+3. Provider Type Contributing Most Food  
+4. Top Receivers by Claimed Quantity  
+5. Total Quantity of Food Available  
+6. Top Cities with Most Food Listings  
+7. Most Common Food Types  
+8. Claims per Food Item  
+9. Provider with Most Completed Claims  
+10. Claims Percentage by Status  
+11. Average Quantity Claimed per Receiver  
+12. Most Claimed Meal Type  
+13. Top Providers by Total Food Donated  
+14. Food Listings Expiring in Next 3 Days  
+15. Daily Number of Claims (Last 10 days)  
+
+---
+
+## 📌 Project Conclusion
+The **Local Food Wastage Management System** was developed to address the problem of surplus food wastage through efficient tracking, analysis, and distribution.  
+Using SQL for data analysis and Streamlit for interactive visualization, it provides actionable insights such as top contributors, food demand trends, and expiry alerts — enabling better operational decisions.  
+
+Expiry alerts ensure perishable items are distributed before spoilage, and city-wise contact lookup improves coordination between donors and receivers.  
+By focusing on real-time, clear, and targeted analytics, the project shows how **data-driven solutions** can minimize wastage, maximize efficiency, and ensure surplus food reaches those who need it most.
+
+---
+
+## ✨ Author
+Made with ❤️ by **Abhinav Viswanathula**
