@@ -44,7 +44,7 @@ By focusing on clear "Top N" metrics (e.g., Top 10 providers, cities, receivers)
 
 ## ⚙️ Installation & Setup
 1. **Clone the Repository**
-git clone https://github.com//local-food-wastage-management.git
+git clone https://github.com/Abhinav1296/local-food-wastage-management.git
 cd local-food-wastage-management
 
 2. **Run the Application**
@@ -87,3 +87,4 @@ By focusing on real-time, clear, and targeted analytics, the project shows how *
 
 ## ✨ Author
 Made with ❤️ by **Abhinav Viswanathula**
+
