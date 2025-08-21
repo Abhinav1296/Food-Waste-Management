@@ -81,7 +81,7 @@ queries = {
            ORDER BY Total_Quantity DESC 
            LIMIT 10;""",
         "bar", "Provider_Type", "Total_Quantity",
-        "Top 10 Food Quantity by Provider Type", "Provider Type", "Quantity"
+        "Top 3 Food Quantity by Provider Type", "Provider Type", "Quantity"
     ),
     "Top Receivers by Claimed Quantity": (
         """SELECT r.Name, SUM(f.Quantity) AS Total_Claimed
@@ -274,3 +274,4 @@ st.markdown(
     """,
     unsafe_allow_html=True
 )
+
